@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="ПР 1 · Рисунок 4" id="pr1-fig4">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1260" pageHeight="814" background="#ffffff" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="proc5" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="28" width="260" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5h" value="5" vertex="1" parent="proc5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5n" value="Создать профиль ситтера" vertex="1" parent="proc5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5_S" value="Ситтер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="158.0" width="195" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="услуги, тарифы, фото, график&#10;доступности" edge="1" parent="1" source="proc5_S" target="proc5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.32500;entryX=0.00000;entryY=0.47667;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="статус создания профиля" edge="1" parent="1" source="proc5" target="proc5_S" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65444;entryX=1.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc5_D2" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="62.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5_D2k" value="D2" vertex="1" parent="proc5_D2" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5_D2n" value="Заявки ситтеров" vertex="1" parent="proc5_D2" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="данные одобренной заявки" edge="1" parent="1" source="proc5_D2" target="proc5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.23889;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc5_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="158.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5_D3k" value="D3" vertex="1" parent="proc5_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc5_D3n" value="Профили ситтеров" vertex="1" parent="proc5_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="профиль ситтера" edge="1" parent="1" source="proc5" target="proc5_D3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.50556;entryX=0.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc5_M" value="Картографический сервис" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="254.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="адрес" edge="1" parent="1" source="proc5" target="proc5_M" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.74333;entryX=0.00000;entryY=0.32500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="координаты" edge="1" parent="1" source="proc5_M" target="proc5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.82500;entryX=1.00000;entryY=0.92111;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="470" width="260" height="312" as="geometry" />
+        </mxCell>
+        <mxCell id="proc6h" value="6" vertex="1" parent="proc6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc6n" value="Редактировать профиль ситтера" vertex="1" parent="proc6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="278" as="geometry" />
+        </mxCell>
+        <mxCell id="proc6_S" value="Ситтер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="576.0" width="195" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="изменённые данные профиля и&#10;графика" edge="1" parent="1" source="proc6_S" target="proc6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.32500;entryX=0.00000;entryY=0.47308;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="статус сохранения" edge="1" parent="1" source="proc6" target="proc6_S" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.67821;entryX=1.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc6_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="504.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc6_D3k" value="D3" vertex="1" parent="proc6_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc6_D3n" value="Профили ситтеров" vertex="1" parent="proc6_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="текущий профиль" edge="1" parent="1" source="proc6_D3" target="proc6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.32500;entryX=1.00000;entryY=0.24231;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e29" value="обновлённый профиль" edge="1" parent="1" source="proc6" target="proc6_D3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.44744;entryX=0.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc6_M" value="Картографический сервис" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="648.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="новый адрес" edge="1" parent="1" source="proc6" target="proc6_M" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.70385;entryX=0.00000;entryY=0.32500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e32" value="координаты" edge="1" parent="1" source="proc6_M" target="proc6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.82500;entryX=1.00000;entryY=0.90897;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

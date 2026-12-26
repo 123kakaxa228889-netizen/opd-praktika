@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="ПР 1 · Рисунок 9" id="pr1-fig9">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1260" pageHeight="1506" background="#ffffff" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="proc19" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="28" width="260" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19h" value="19" vertex="1" parent="proc19" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19n" value="Оставить отзыв и оценку" vertex="1" parent="proc19" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="110.0" width="195" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="оценка (1–5), текст отзыва" edge="1" parent="1" source="proc19_O" target="proc19" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.32500;entryX=0.00000;entryY=0.46818;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="статус публикации отзыва" edge="1" parent="1" source="proc19" target="proc19_O" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.71061;entryX=1.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc19_D5" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="62.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19_D5k" value="D5" vertex="1" parent="proc19_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19_D5n" value="Запросы на передержку" vertex="1" parent="proc19_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="данные завершённого&#10;бронирования" edge="1" parent="1" source="proc19_D5" target="proc19" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.32576;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc19_D6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="158.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19_D6k" value="D6" vertex="1" parent="proc19_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc19_D6n" value="Отзывы и оценки" vertex="1" parent="proc19_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="отзывы по бронированию" edge="1" parent="1" source="proc19_D6" target="proc19" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.32500;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="отзыв и оценка" edge="1" parent="1" source="proc19" target="proc19_D6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.89242;entryX=0.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc20" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="374" width="260" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20h" value="20" vertex="1" parent="proc20" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20n" value="Пересчитать рейтинг ситтера" vertex="1" parent="proc20" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20_D6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="408.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20_D6k" value="D6" vertex="1" parent="proc20_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20_D6n" value="Отзывы и оценки" vertex="1" parent="proc20_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="опубликованные оценки ситтера" edge="1" parent="1" source="proc20_D6" target="proc20" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.32576;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc20_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="504.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20_D3k" value="D3" vertex="1" parent="proc20_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc20_D3n" value="Профили ситтеров" vertex="1" parent="proc20_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="текущий рейтинг" edge="1" parent="1" source="proc20_D3" target="proc20" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.32500;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e28" value="средний рейтинг, число отзывов" edge="1" parent="1" source="proc20" target="proc20_D3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.89242;entryX=0.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e29" value="ID ситтера, новая оценка" edge="1" parent="1" source="proc19" target="proc20" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc21" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="720" width="260" height="264" as="geometry" />
+        </mxCell>
+        <mxCell id="proc21h" value="21" vertex="1" parent="proc21" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc21n" value="Ответить на отзыв" vertex="1" parent="proc21" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="proc21_S" value="Ситтер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="802.0" width="195" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="отзывы о ситтере" edge="1" parent="1" source="proc21" target="proc21_S" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.46818;entryX=1.00000;entryY=0.32500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" value="текст ответа" edge="1" parent="1" source="proc21_S" target="proc21" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.82500;entryX=0.00000;entryY=0.71061;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc21_D6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="754.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc21_D6k" value="D6" vertex="1" parent="proc21_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc21_D6n" value="Отзывы и оценки" vertex="1" parent="proc21_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" value="отзывы о ситтере" edge="1" parent="1" source="proc21_D6" target="proc21" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.32500;entryX=1.00000;entryY=0.28636;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e40" value="ответ на отзыв" edge="1" parent="1" source="proc21" target="proc21_D6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.52879;entryX=0.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc21_N" value="23&#10;Отправить уведомление" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#e4e4e4;dashed=1;rounded=1;arcSize=10;">
+          <mxGeometry x="1015" y="898.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e42" value="событие: ответ на отзыв" edge="1" parent="1" source="proc21" target="proc21_N" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.87121;entryX=0.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="1066" width="260" height="408" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22h" value="22" vertex="1" parent="proc22" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22n" value="Модерировать отзывы и жалобы" vertex="1" parent="proc22" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="374" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="1124.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" value="жалоба на отзыв" edge="1" parent="1" source="proc22_O" target="proc22" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.65000;entryX=0.00000;entryY=0.26961;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22_S" value="Ситтер" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="1220.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e49" value="жалоба на отзыв" edge="1" parent="1" source="proc22_S" target="proc22" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.65000;entryX=0.00000;entryY=0.50490;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22_A" value="Администратор" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="1316.0" width="195" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e51" value="жалоба и отзыв на модерацию" edge="1" parent="1" source="proc22" target="proc22_A" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.71471;entryX=1.00000;entryY=0.32500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e52" value="решение по отзыву" edge="1" parent="1" source="proc22_A" target="proc22" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.82500;entryX=0.00000;entryY=0.87157;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22_D8" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="1100.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22_D8k" value="D8" vertex="1" parent="proc22_D8" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22_D8n" value="Жалобы" vertex="1" parent="proc22_D8" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" value="запись жалобы" edge="1" parent="1" source="proc22" target="proc22_D8" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.18529;entryX=0.00000;entryY=0.32500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e57" value="жалобы на рассмотрение" edge="1" parent="1" source="proc22_D8" target="proc22" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.82500;entryX=1.00000;entryY=0.34216;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22_D6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="1244.0" width="225" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22_D6k" value="D6" vertex="1" parent="proc22_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="proc22_D6n" value="Отзывы и оценки" vertex="1" parent="proc22_D6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="e61" value="спорный отзыв" edge="1" parent="1" source="proc22_D6" target="proc22" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.32500;entryX=1.00000;entryY=0.53824;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e62" value="статус отзыва" edge="1" parent="1" source="proc22" target="proc22_D6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.69510;entryX=0.00000;entryY=0.82500;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc22_N" value="23&#10;Отправить уведомление" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#e4e4e4;dashed=1;rounded=1;arcSize=10;">
+          <mxGeometry x="1015" y="1388.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e64" value="событие: решение по жалобе" edge="1" parent="1" source="proc22" target="proc22_N" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.91667;entryX=0.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

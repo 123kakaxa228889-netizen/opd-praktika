@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="ПР 1 · Рисунок 12" id="pr1-fig12">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1260" pageHeight="1574" background="#ffffff" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="proc14.1" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="28" width="260" height="216" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1h" value="14.1" vertex="1" parent="proc14.1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1n" value="Выбрать ситтера и питомцев" vertex="1" parent="proc14.1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="110.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="выбор ситтера и питомцев" edge="1" parent="1" source="proc14.1_O" target="proc14.1" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.65000;entryX=0.00000;entryY=0.62037;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.1_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="62.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1_D3k" value="D3" vertex="1" parent="proc14.1_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1_D3n" value="Профили ситтеров" vertex="1" parent="proc14.1_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="допустимые виды животных" edge="1" parent="1" source="proc14.1_D3" target="proc14.1" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.39815;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.1_D4" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="158.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1_D4k" value="D4" vertex="1" parent="proc14.1_D4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.1_D4n" value="Профили питомцев" vertex="1" parent="proc14.1_D4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="профили питомцев владельца" edge="1" parent="1" source="proc14.1_D4" target="proc14.1" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.84259;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.2" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="326" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.2h" value="14.2" vertex="1" parent="proc14.2" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.2n" value="Указать даты и услуги" vertex="1" parent="proc14.2" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.2_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="360.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="даты, услуги, комментарий" edge="1" parent="1" source="proc14.2_O" target="proc14.2" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.65000;entryX=0.00000;entryY=0.71667;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="ситтер и питомцы" edge="1" parent="1" source="proc14.1" target="proc14.2" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="528" width="260" height="216" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3h" value="14.3" vertex="1" parent="proc14.3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3n" value="Проверить доступность ситтера" vertex="1" parent="proc14.3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="610.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="сообщение о недоступности дат" edge="1" parent="1" source="proc14.3" target="proc14.3_O" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.62037;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.3_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="562.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3_D3k" value="D3" vertex="1" parent="proc14.3_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3_D3n" value="Профили ситтеров" vertex="1" parent="proc14.3_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" value="график, заблокированные даты,&#10;вместимость" edge="1" parent="1" source="proc14.3_D3" target="proc14.3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.39815;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.3_D5" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="658.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3_D5k" value="D5" vertex="1" parent="proc14.3_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.3_D5n" value="Запросы на передержку" vertex="1" parent="proc14.3_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" value="подтверждённые бронирования" edge="1" parent="1" source="proc14.3_D5" target="proc14.3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.84259;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" value="ситтер, питомцы, даты" edge="1" parent="1" source="proc14.2" target="proc14.3" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.4" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="826" width="260" height="216" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4h" value="14.4" vertex="1" parent="proc14.4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4n" value="Проверить допустимость питомцев" vertex="1" parent="proc14.4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="908.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e39" value="сообщение об ограничениях" edge="1" parent="1" source="proc14.4" target="proc14.4_O" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.62037;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.4_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="860.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4_D3k" value="D3" vertex="1" parent="proc14.4_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4_D3n" value="Профили ситтеров" vertex="1" parent="proc14.4_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e43" value="правила и ограничения ситтера" edge="1" parent="1" source="proc14.4_D3" target="proc14.4" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.39815;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.4_D4" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="956.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4_D4k" value="D4" vertex="1" parent="proc14.4_D4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.4_D4n" value="Профили питомцев" vertex="1" parent="proc14.4_D4" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e47" value="вид, возраст, вес, прививки" edge="1" parent="1" source="proc14.4_D4" target="proc14.4" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.84259;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e48" value="подтверждённые даты" edge="1" parent="1" source="proc14.3" target="proc14.4" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.5" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="1124" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.5h" value="14.5" vertex="1" parent="proc14.5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.5n" value="Рассчитать стоимость" vertex="1" parent="proc14.5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.5_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="1158.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e53" value="предварительная стоимость" edge="1" parent="1" source="proc14.5" target="proc14.5_O" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.71667;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.5_D3" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="1158.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.5_D3k" value="D3" vertex="1" parent="proc14.5_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.5_D3n" value="Профили ситтеров" vertex="1" parent="proc14.5_D3" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e57" value="тарифы ситтера" edge="1" parent="1" source="proc14.5_D3" target="proc14.5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.65000;entryX=1.00000;entryY=0.71667;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e58" value="допустимый запрос" edge="1" parent="1" source="proc14.4" target="proc14.5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.6" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;rounded=1;arcSize=7;fillColor=#ffb66d;">
+          <mxGeometry x="485" y="1326" width="260" height="216" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.6h" value="14.6" vertex="1" parent="proc14.6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.6n" value="Сохранить запрос и передать ситтеру" vertex="1" parent="proc14.6" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="6" y="32" width="248" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.6_O" value="Владелец питомца" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="20" y="1408.0" width="195" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e63" value="статус запроса" edge="1" parent="1" source="proc14.6" target="proc14.6_O" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.00000;exitY=0.62037;entryX=1.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.6_D5" value="" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#ffb66d;">
+          <mxGeometry x="1015" y="1360.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.6_D5k" value="D5" vertex="1" parent="proc14.6_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fontStyle=1;">
+          <mxGeometry x="0" y="0" width="43" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="proc14.6_D5n" value="Запросы на передержку" vertex="1" parent="proc14.6_D5" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;strokeColor=none;fillColor=none;">
+          <mxGeometry x="45" y="0" width="178" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e67" value="запрос на передержку" edge="1" parent="1" source="proc14.6" target="proc14.6_D5" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.39815;entryX=0.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="proc14.6_N" value="23&#10;Отправить уведомление" vertex="1" parent="1" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=17;fontColor=#161616;strokeColor=#171717;fillColor=#ffffff;strokeWidth=1.7;fillColor=#e4e4e4;dashed=1;rounded=1;arcSize=10;">
+          <mxGeometry x="1015" y="1456.0" width="225" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e69" value="событие: новый запрос" edge="1" parent="1" source="proc14.6" target="proc14.6_N" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=1.00000;exitY=0.84259;entryX=0.00000;entryY=0.65000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e70" value="запрос со стоимостью" edge="1" parent="1" source="proc14.5" target="proc14.6" style="edgeStyle=none;rounded=0;html=0;fontFamily=Arial;fontSize=15;fontColor=#161616;strokeColor=#151515;strokeWidth=1.6;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;exitX=0.73000;exitY=1.00000;entryX=0.73000;entryY=0.00000;exitPerimeter=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
